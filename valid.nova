@@ -1,0 +1,16 @@
+word name
+get name
+show "Hello " + name
+
+num total = 0
+num i = 1
+again i <= 5
+    total = total + i
+    i = i + 1
+done
+
+when total > 10
+    show "big"
+other
+    show "small"
+done

@@ -1,0 +1,4 @@
+num age = "ten"
+show score
+word w = "a"
+show w * 2
